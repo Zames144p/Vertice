@@ -17,4 +17,8 @@ class UsuarioController extends Controller{
         Auth::logout();
         return redirect()->route('login');
     } //vai deletar o proprio usuario
+
+    public function perfil(){
+        return inertia('perfil');
+    }
 }

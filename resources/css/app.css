@@ -9,3 +9,29 @@
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
         'Noto Color Emoji';
 }
+
+/* Scrollbar personalizada - Vértice (Firefox) */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(45, 212, 191, 0.28) transparent;
+}
+
+/* Scrollbar personalizada - Vértice (Chrome, Edge, Brave, Opera) */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(45, 212, 191, 0.25);
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(45, 212, 191, 0.5);
+}
+
