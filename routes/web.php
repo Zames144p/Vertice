@@ -2,6 +2,7 @@
 
 // Aqui fica as rotas da aplicação, tem session state, coockies e proteção CSRF, então é necessário para rotas que precisam de autenticação e autorização.
 
+use App\Http\Controllers\CargasController;
 use App\Http\Controllers\FrotasController;
 use App\Http\Controllers\RastreioController;
 use App\Http\Controllers\LoginController;
@@ -24,5 +25,6 @@ Route::middleware('auth')->group(function () {
     Route::get('/frotas', [FrotasController::class, 'frotas'])->name('frotas');
     Route::get('/rastreios', [RastreioController::class, 'rastreios'])->name('rastreios');
     Route::get('/perfil', [UsuarioController::class, 'perfil'])->name('perfil');
+    Route::get('/cargas', [CargasController::class, 'cargas'])->name('cargas');
 });
 
